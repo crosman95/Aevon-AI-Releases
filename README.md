@@ -14,6 +14,8 @@
 
 **Aevon AI** brings local AI models, image generation and development tools together in one native macOS workspace. Choose the models that suit your Mac, keep conversations in your own storage, and switch between creative and technical tasks without starting a new chat.
 
+![Aevon AI — English workspace](aevon-en.png)
+
 ### Features
 
 | Feature | What you can do |
@@ -52,6 +54,8 @@ Local conversations, project files and model data stay on your chosen storage. O
 ## Magyar
 
 **Az Aevon AI** egy helyi mesterségesintelligencia-munkakörnyezet macOS-re. Egy helyen kezeli a beszélgetéseket, a képgenerálást, a fejlesztői eszközöket és a különböző AI-modelleket. A beszélgetéseid és modelljeid a saját tárhelyeden maradnak.
+
+![Aevon AI — magyar munkaterület](aevon-hu.png)
 
 ### Főbb funkciók
 
